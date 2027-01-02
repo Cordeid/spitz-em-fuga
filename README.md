@@ -2,7 +2,7 @@
 
 Ele fugiu do banho. Agora corra!
 
-Jogo de corrida 2D para navegador, no celular ou no computador: cinco faixas, três corações e duas fases de cinco minutos, do bairro até a praia.
+Jogo de corrida 2D para navegador, no celular ou no computador: cinco faixas, três corações e três fases de cinco minutos: bairro, praia e floresta.
 
 **Jogue aqui:** https://cordeid.github.io/spitz-em-fuga/
 
@@ -12,7 +12,9 @@ Jogo de corrida 2D para navegador, no celular ou no computador: cinco faixas, tr
 | Pular | Deslizar para cima | Espaço |
 | Latir (quebra caixas) | Botão AU! | F |
 
-Na praia, correr na ciclovia vale pontos em dobro, mas as bicicletas vêm dos dois lados. Os pontos das duas fases se somam.
+Na praia, correr na ciclovia vale pontos em dobro, mas as bicicletas vêm dos dois lados. Na floresta, pule troncos, fique nas tábuas das pontes e não pule embaixo dos arcos. Os pontos das fases se somam.
+
+Cada vitória libera uma recompensa: novos cachorros, Coleira da Sorte, Pulo do Gato e coração extra. Um código de nove letras guarda tudo em qualquer aparelho. Há um osso dourado escondido em cada fase.
 
 Cada caixa quebrada vale 50 pontos, e cada coração que sobrar no fim vale 500. Os dez melhores assinam o ranking com três letras.
 
